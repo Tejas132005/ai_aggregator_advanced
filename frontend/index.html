@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat Aggregator | Professional Edition</title>
+    <meta name="description" content="Compare responses from multiple LLMs side-by-side. Powered by LLaMA, Gemma, and Groq.">
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+<body data-bs-theme="dark">
+
+<div class="app-container d-flex">
+    <!-- Main Chat Area -->
+    <main class="chat-main d-flex flex-column flex-grow-1">
+        <header class="chat-header d-flex align-items-center justify-content-between p-3 border-bottom border-secondary">
+            <h1 class="h5 mb-0 fw-bold"><i class="bi bi-cpu text-primary me-2"></i> AI Aggregator</h1>
+            <button type="button" class="btn btn-outline-light btn-sm" id="new-chat-btn">
+                <i class="bi bi-plus-lg me-1"></i> New Chat
+            </button>
+        </header>
+
+        <!-- Message Feed -->
+        <div id="message-feed" class="flex-grow-1 overflow-auto p-4 d-flex flex-column gap-4">
+            <div id="empty-state" class="text-center my-auto opacity-50">
+                <i class="bi bi-chat-dots display-1 mb-3"></i>
+                <h2>How can I help you today?</h2>
+                <p>Select multiple models to compare their perspectives in one turn.</p>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-wrapper p-4">
+            <div class="container-md max-width-800">
+                <div class="input-card border border-secondary p-3 rounded-4 shadow-sm">
+                    <!-- Model Selector -->
+                    <div class="d-flex align-items-center gap-3 mb-2 small opacity-75">
+                         <span class="fw-bold"><i class="bi bi-robot me-1"></i> Active Models:</span>
+                         <div class="btn-group btn-group-sm" role="group">
+                            <input type="checkbox" class="btn-check" id="model-llama" checked autocomplete="off">
+                            <label class="btn btn-outline-primary btn-sm rounded-pill px-3" for="model-llama">LLaMA 3.2</label>
+                            
+                            <input type="checkbox" class="btn-check" id="model-gemma" checked autocomplete="off">
+                            <label class="btn btn-outline-warning btn-sm rounded-pill px-3 mx-2" for="model-gemma">Gemma 3</label>
+                            
+                            <input type="checkbox" class="btn-check" id="model-groq" checked autocomplete="off">
+                            <label class="btn btn-outline-success btn-sm rounded-pill px-3" for="model-groq">Groq (Llama-3.3)</label>
+                         </div>
+                    </div>
+
+                    <!-- Prompt Field -->
+                    <div class="d-flex align-items-end gap-2">
+                        <textarea 
+                            id="chat-prompt" 
+                            class="form-control bg-transparent border-0 text-white shadow-none p-0" 
+                            placeholder="Message AI Aggregator..." 
+                            rows="2"
+                        ></textarea>
+                        <button type="button" class="btn btn-primary rounded-circle p-2 shadow flex-shrink-0" id="submit-btn">
+                            <i class="bi bi-arrow-up"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Sidebar (Right Side) -->
+    <aside class="history-sidebar border-start border-secondary p-3 overflow-auto">
+        <h6 class="text-uppercase small mb-4 opacity-75 fw-bold"><i class="bi bi-clock-history me-2"></i> Recent History</h6>
+        <div id="history-list" class="d-flex flex-column gap-2">
+            <div class="text-center p-5 opacity-25">No history yet</div>
+        </div>
+    </aside>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

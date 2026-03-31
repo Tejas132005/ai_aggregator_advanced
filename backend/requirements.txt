@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-ollama
+langchain-groq
+python-dotenv
+pydantic
+aiohttp
+sqlalchemy
+aiosqlite

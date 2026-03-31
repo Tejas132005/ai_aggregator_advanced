@@ -1,0 +1,92 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables
+.env
+.env.*
+*.env
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Type checkers
+.mypy_cache/
+.pyre/
+
+# Linting
+.ruff_cache/
+
+# C extensions
+*.so
+
+# Secrets / keys
+*.pem
+*.key
+*.crt
+
+# Model files (optional – depends on your workflow)
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.h5
+*.onnx
+
+# Large data files (important for ML/LLM projects)
+data/
+datasets/
+*.csv
+*.jsonl
+*.parquet
+
+# Cache folders
+.cache/
+.tmp/
+
+# Docker (optional)
+*.pid
+*.seed
+
+# Node (if frontend included)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+*.bak
+*.swp
+*.tmp
